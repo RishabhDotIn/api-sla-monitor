@@ -1,0 +1,20 @@
+# Assessment brief PDF (do not push)
+Chitkara_AI_Question.pdf
+*.pdf
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.coverage
+htmlcov/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
